@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A16 XM Assistant</string>
+    <string name="server_url_hint">Ollama URL (http://192.168.1.10:11434)</string>
+    <string name="model_hint">Model (for example qwen2.5:3b)</string>
+    <string name="message_hint">Ask or give an approved device action</string>
+    <string name="send">Send</string>
+</resources>
