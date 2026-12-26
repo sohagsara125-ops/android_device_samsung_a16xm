@@ -21,13 +21,27 @@
 ## Multidisabler
 once in twrp go to advanced, terminal and type "multidisabler" to stop restoration of stock recovery
 
-# A16 XM local AI assistant
+# Personal AI for A16 XM
 
-The `assistant` Android app connects to an Ollama-compatible server over the local network.
+The `assistant` Android app supports a free Gemini API tier and a local Ollama server.
 
-1. Start Ollama on the LAN server and expose it on port `11434`.
-2. Open the app and enter the server URL, for example `http://192.168.1.10:11434`.
-3. Enter an installed Ollama model name, for example `qwen2.5:3b`.
-4. Enable the app in Android Settings > Accessibility for Home, Recents, and Notifications actions.
+## Gemini setup
+
+1. Create a free API key in Google AI Studio.
+2. Open the app and select **Gemini API**.
+3. Enter the API key and keep `gemini-2.5-flash` as the model.
+4. Use the **ছবি** button to attach an image for vision questions.
+5. Use the **ভয়েস** button for Bengali speech input and spoken replies.
+
+Gemini API usage is subject to Google's current free-tier limits and terms.
+
+## Local Ollama setup
+
+1. Start Ollama on a LAN server and expose it on port `11434`.
+2. Select **Local Ollama**.
+3. Enter the server URL, for example `http://192.168.1.10:11434`.
+4. Enter an installed Ollama model name, for example `qwen2.5:3b`.
+
+Press **ভয়েস** and speak supported actions in Bengali or English, such as “হোমে যাও”, “নোটিফিকেশন দেখাও”, “সাম্প্রতিক অ্যাপ দেখাও”, or “YouTube খোলো”. App launches ask for confirmation. Home, Recents, and Notifications actions require enabling the app in Android Settings > Accessibility.
 
 The app only performs built-in, confirmed actions for `open <app name>`, `home`, `recents`, and `notifications`. Opening an app requires confirmation.

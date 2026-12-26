@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">A16 XM Assistant</string>
+    <string name="app_name">Personal AI</string>
+    <string name="api_key_hint">Gemini API Key</string>
+    <string name="attach_image">ছবি</string>
+    <string name="voice">ভয়েস</string>
     <string name="server_url_hint">Ollama URL (http://192.168.1.10:11434)</string>
-    <string name="model_hint">Model (for example qwen2.5:3b)</string>
-    <string name="message_hint">Ask or give an approved device action</string>
-    <string name="send">Send</string>
+    <string name="model_hint">মডেল (যেমন gemini-2.5-flash অথবা qwen2.5:3b)</string>
+    <string name="message_hint">প্রশ্ন করুন অথবা অনুমোদিত ডিভাইস action দিন</string>
+    <string name="send">পাঠান</string>
 </resources>
